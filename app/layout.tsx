@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Ghost Shift — Reverse Arcade",
   description:
-    "Four ghosts, four sequences. Catch PAC-AI before the final pellet.",
+    "A seven-wave reverse arcade in chronological order: command an invasion, launch meteors, hunt PAC-AI, weaponize a crossing, defend a gorilla, build road hazards, then control a street gang.",
 };
 
 export const viewport: Viewport = {
